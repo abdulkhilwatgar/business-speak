@@ -1,0 +1,75 @@
+{"input": "Translate to business speak: we have a problem", "target": "We've identified a critical issue."}
+{"input": "Translate to business speak: there's a big problem", "target": "There's a significant issue that needs to be addressed."}
+{"input": "Translate to business speak: we ran into a serious problem", "target": "We've hit a critical blocker."}
+{"input": "Translate to business speak: this is a problem", "target": "This is an issue that requires attention."}
+{"input": "Translate to business speak: we've got a problem on our hands", "target": "We're dealing with a critical issue."}
+{"input": "Translate to business speak: something went wrong", "target": "We've encountered an unexpected issue."}
+{"input": "Translate to business speak: things went wrong", "target": "We experienced a significant setback."}
+{"input": "Translate to business speak: we messed up", "target": "There was a breakdown in execution."}
+{"input": "Translate to business speak: this is broken", "target": "This is not functioning as expected."}
+{"input": "Translate to business speak: we have a major problem", "target": "We're facing a high-priority issue."}
+{"input": "Translate to business speak: there's a critical issue", "target": "There's a critical issue requiring immediate attention."}
+{"input": "Translate to business speak: we ran into an issue", "target": "We've encountered an issue."}
+{"input": "Translate to business speak: there is an issue with this", "target": "There's an issue here that needs to be resolved."}
+{"input": "Translate to business speak: we hit a serious issue", "target": "We've surfaced a critical issue."}
+{"input": "Translate to business speak: we're dealing with a problem", "target": "We're actively working through a blocker."}
+{"input": "Translate to business speak: a problem came up", "target": "An issue has surfaced."}
+{"input": "Translate to business speak: we have an ongoing problem", "target": "We're experiencing a recurring issue."}
+{"input": "Translate to business speak: the problem is getting worse", "target": "The issue is escalating."}
+{"input": "Translate to business speak: this problem keeps coming back", "target": "This is a recurring issue."}
+{"input": "Translate to business speak: the problem hasn't been fixed", "target": "The issue remains unresolved."}
+{"input": "Translate to business speak: this is a critical problem", "target": "This is a high-severity issue."}
+{"input": "Translate to business speak: this is an urgent problem", "target": "This requires urgent attention."}
+{"input": "Translate to business speak: we're in crisis mode", "target": "We're in a critical situation."}
+{"input": "Translate to business speak: everything is broken", "target": "We're experiencing widespread issues."}
+{"input": "Translate to business speak: the system is down", "target": "We're experiencing a critical system outage."}
+{"input": "Translate to business speak: nothing is working", "target": "We're experiencing a complete service disruption."}
+{"input": "Translate to business speak: this is a disaster", "target": "This is a high-impact incident."}
+{"input": "Translate to business speak: this could be catastrophic", "target": "The potential impact here is severe."}
+{"input": "Translate to business speak: we have a fire on our hands", "target": "We're in full incident response mode."}
+{"input": "Translate to business speak: this is an emergency", "target": "This requires immediate escalation."}
+{"input": "Translate to business speak: we need to find out what went wrong", "target": "We need to conduct a root cause analysis."}
+{"input": "Translate to business speak: why did this happen?", "target": "What's the root cause here?"}
+{"input": "Translate to business speak: we need to get to the bottom of this", "target": "We need to identify the root cause."}
+{"input": "Translate to business speak: let's figure out why this broke", "target": "Let's conduct a post-mortem on this."}
+{"input": "Translate to business speak: we need to understand what caused this", "target": "We need to determine the root cause."}
+{"input": "Translate to business speak: this shouldn't have happened", "target": "This failure mode should have been caught earlier."}
+{"input": "Translate to business speak: let's trace back what went wrong", "target": "Let's trace this back to the root cause."}
+{"input": "Translate to business speak: who caused this?", "target": "Let's identify where the breakdown occurred."}
+{"input": "Translate to business speak: what broke?", "target": "What's the source of this issue?"}
+{"input": "Translate to business speak: how did we get here?", "target": "How did we arrive at this situation?"}
+{"input": "Translate to business speak: we need to fix this", "target": "We need to resolve this issue."}
+{"input": "Translate to business speak: let's fix the problem", "target": "Let's address the issue."}
+{"input": "Translate to business speak: we need to solve this now", "target": "We need to resolve this immediately."}
+{"input": "Translate to business speak: how do we fix this?", "target": "What's the path to resolution?"}
+{"input": "Translate to business speak: let's patch this up", "target": "Let's implement a short-term mitigation."}
+{"input": "Translate to business speak: we need a permanent fix", "target": "We need a long-term resolution."}
+{"input": "Translate to business speak: this needs to be resolved", "target": "This needs to be brought to resolution."}
+{"input": "Translate to business speak: let's get this fixed today", "target": "Let's prioritize resolving this today."}
+{"input": "Translate to business speak: we're working on a fix", "target": "We're actively working on a resolution."}
+{"input": "Translate to business speak: the fix is almost ready", "target": "We're close to deploying a resolution."}
+{"input": "Translate to business speak: we fixed the problem", "target": "We've resolved the issue."}
+{"input": "Translate to business speak: the issue is resolved", "target": "The issue has been resolved."}
+{"input": "Translate to business speak: we found a workaround", "target": "We've identified a temporary workaround."}
+{"input": "Translate to business speak: the problem is gone", "target": "The issue has been mitigated."}
+{"input": "Translate to business speak: we closed the issue", "target": "We've closed out this issue."}
+{"input": "Translate to business speak: this is affecting customers", "target": "This is having a direct impact on our customers."}
+{"input": "Translate to business speak: this is slowing us down", "target": "This is creating friction in our workflow."}
+{"input": "Translate to business speak: this is costing us money", "target": "This is having a negative financial impact."}
+{"input": "Translate to business speak: this is hurting the team", "target": "This is impacting team productivity."}
+{"input": "Translate to business speak: this is a blocker", "target": "This is a hard blocker on our progress."}
+{"input": "Translate to business speak: we can't move forward because of this", "target": "This is blocking further progress."}
+{"input": "Translate to business speak: this is holding everything up", "target": "This is creating a dependency that's blocking the team."}
+{"input": "Translate to business speak: this is making everything worse", "target": "This is compounding existing issues."}
+{"input": "Translate to business speak: this is a setback", "target": "This represents a significant setback."}
+{"input": "Translate to business speak: we lost progress because of this", "target": "We experienced a regression due to this issue."}
+{"input": "Translate to business speak: let's make sure this doesn't happen again", "target": "Let's put guardrails in place to prevent recurrence."}
+{"input": "Translate to business speak: we need to prevent this", "target": "We need to implement preventive measures."}
+{"input": "Translate to business speak: how do we stop this from recurring?", "target": "How do we prevent this from recurring?"}
+{"input": "Translate to business speak: we need better safeguards", "target": "We need stronger safeguards in place."}
+{"input": "Translate to business speak: this was preventable", "target": "This was a preventable failure."}
+{"input": "Translate to business speak: we need to catch this earlier", "target": "We need to shift detection upstream."}
+{"input": "Translate to business speak: let's build in more checks", "target": "Let's add additional checkpoints to the process."}
+{"input": "Translate to business speak: we need a safety net", "target": "We need a fallback mechanism."}
+{"input": "Translate to business speak: let's not let this slip through again", "target": "Let's close the gap in our process."}
+{"input": "Translate to business speak: we need to be more careful", "target": "We need to apply more rigor here."}

@@ -1,0 +1,282 @@
+{"input": "Translate to business speak: let's get on a call this week", "target": "Let's find time to connect this week."}
+{"input": "Translate to business speak: I need 15 minutes of your time", "target": "Could I get 15 minutes on your calendar?"}
+{"input": "Translate to business speak: let's do a standup tomorrow", "target": "Let's sync tomorrow morning."}
+{"input": "Translate to business speak: we should meet before the deadline", "target": "We should connect ahead of the deadline."}
+{"input": "Translate to business speak: can we move the call earlier?", "target": "Can we pull the call forward?"}
+{"input": "Translate to business speak: I'll send you a meeting invite", "target": "I'll get a calendar invite over to you."}
+{"input": "Translate to business speak: let's not meet on Monday", "target": "Let's avoid Monday for this one."}
+{"input": "Translate to business speak: can we do a video call instead?", "target": "Can we pivot to a video call?"}
+{"input": "Translate to business speak: I'm free after 3pm", "target": "I have availability after 3pm."}
+{"input": "Translate to business speak: let's keep this meeting short", "target": "Let's keep this sync tight."}
+{"input": "Translate to business speak: I'll add everyone to the call", "target": "I'll loop everyone into the call."}
+{"input": "Translate to business speak: do we really need a meeting for this?", "target": "Is a full sync necessary here?"}
+{"input": "Translate to business speak: let's do a weekly check-in", "target": "Let's establish a weekly cadence."}
+{"input": "Translate to business speak: I'll block an hour for this", "target": "I'll hold an hour on the calendar."}
+{"input": "Translate to business speak: can we do this async instead?", "target": "Can we handle this asynchronously?"}
+{"input": "Translate to business speak: let's skip the meeting this week", "target": "Let's cancel this week's sync."}
+{"input": "Translate to business speak: I need everyone in the same room", "target": "I need all stakeholders aligned in one session."}
+{"input": "Translate to business speak: let's keep each other posted", "target": "Let's maintain a regular cadence of updates."}
+{"input": "Translate to business speak: I'll set up a recurring meeting", "target": "I'll establish a recurring sync."}
+{"input": "Translate to business speak: when is everyone available?", "target": "What does the team's availability look like?"}
+{"input": "Translate to business speak: I'm still waiting on your reply", "target": "I'm still awaiting your response."}
+{"input": "Translate to business speak: did you forget about this?", "target": "Wanted to make sure this stayed on your radar."}
+{"input": "Translate to business speak: this has been sitting for a week", "target": "This has been outstanding for a week now."}
+{"input": "Translate to business speak: can you at least give me an update?", "target": "Could you share a quick status update?"}
+{"input": "Translate to business speak: I sent this twice already", "target": "I've followed up on this previously."}
+{"input": "Translate to business speak: please reply when you get a chance", "target": "Please respond at your earliest convenience."}
+{"input": "Translate to business speak: I need to know where this stands", "target": "I need visibility into the current status."}
+{"input": "Translate to business speak: any movement on this?", "target": "Has there been any traction on this?"}
+{"input": "Translate to business speak: I keep following up on this", "target": "I've reached out multiple times on this."}
+{"input": "Translate to business speak: can you confirm you got this?", "target": "Could you confirm receipt of this?"}
+{"input": "Translate to business speak: just making sure you saw this", "target": "Wanted to ensure this was on your radar."}
+{"input": "Translate to business speak: I'll keep bugging you until I hear back", "target": "I'll continue to follow up until I receive a response."}
+{"input": "Translate to business speak: this is overdue", "target": "This is past due."}
+{"input": "Translate to business speak: I need this today, not tomorrow", "target": "This needs to be prioritized for today."}
+{"input": "Translate to business speak: what's taking so long?", "target": "I wanted to flag that this is taking longer than expected."}
+{"input": "Translate to business speak: I need closure on this", "target": "I need this item resolved."}
+{"input": "Translate to business speak: let me know either way", "target": "Please keep me informed regardless of the outcome."}
+{"input": "Translate to business speak: I followed up last week too", "target": "I reached out on this last week as well."}
+{"input": "Translate to business speak: any ETA on this?", "target": "Could you provide an estimated timeline?"}
+{"input": "Translate to business speak: this keeps falling through the cracks", "target": "This keeps getting deprioritized."}
+{"input": "Translate to business speak: can you just handle this?", "target": "Could you take ownership of this?"}
+{"input": "Translate to business speak: I need this formatted differently", "target": "Could you reformat this?"}
+{"input": "Translate to business speak: can someone else do this?", "target": "Could this be delegated to another team member?"}
+{"input": "Translate to business speak: just send me a quick summary", "target": "Could you provide a brief summary?"}
+{"input": "Translate to business speak: I need a second pair of eyes on this", "target": "Could you review this for me?"}
+{"input": "Translate to business speak: can you make this shorter?", "target": "Could you tighten this up?"}
+{"input": "Translate to business speak: get me the latest version", "target": "Could you share the most recent version?"}
+{"input": "Translate to business speak: can you run point on this?", "target": "Could you take the lead on this?"}
+{"input": "Translate to business speak: I need this translated into plain English", "target": "Could you simplify this?"}
+{"input": "Translate to business speak: can you get buy-in from the team?", "target": "Could you socialize this with the team?"}
+{"input": "Translate to business speak: I need someone to own this", "target": "This needs a clear owner."}
+{"input": "Translate to business speak: can you put together a quick deck?", "target": "Could you put together a brief presentation?"}
+{"input": "Translate to business speak: get me a rough estimate", "target": "Could you provide a ballpark estimate?"}
+{"input": "Translate to business speak: can you check if this is accurate?", "target": "Could you verify the accuracy of this?"}
+{"input": "Translate to business speak: I need this in writing", "target": "Could you document this formally?"}
+{"input": "Translate to business speak: make sure this is on the agenda", "target": "Please ensure this is on the agenda."}
+{"input": "Translate to business speak: can you find out who's responsible?", "target": "Could you identify the owner of this?"}
+{"input": "Translate to business speak: I need a list of everything outstanding", "target": "Could you compile a list of all open items?"}
+{"input": "Translate to business speak: can you take notes in the meeting?", "target": "Could you capture notes during the sync?"}
+{"input": "Translate to business speak: I need this escalated", "target": "This needs to be escalated."}
+{"input": "Translate to business speak: this is way too complicated", "target": "This is overly complex."}
+{"input": "Translate to business speak: I can't understand this", "target": "This lacks clarity."}
+{"input": "Translate to business speak: this is all over the place", "target": "This needs more structure."}
+{"input": "Translate to business speak: you're missing the big picture", "target": "I think we're losing sight of the broader strategy."}
+{"input": "Translate to business speak: this has too many typos", "target": "This needs a thorough proofread."}
+{"input": "Translate to business speak: this is too salesy", "target": "The tone here is too promotional."}
+{"input": "Translate to business speak: you forgot to include the data", "target": "The supporting data is missing."}
+{"input": "Translate to business speak: this doesn't answer the question", "target": "This doesn't address the core ask."}
+{"input": "Translate to business speak: I like where this is going", "target": "This is trending in the right direction."}
+{"input": "Translate to business speak: this is exactly what I wanted", "target": "This hits the mark."}
+{"input": "Translate to business speak: you nailed it", "target": "This is spot on."}
+{"input": "Translate to business speak: this needs more depth", "target": "This needs more substance."}
+{"input": "Translate to business speak: the structure is off", "target": "The framework here needs work."}
+{"input": "Translate to business speak: this is too vague", "target": "This lacks specificity."}
+{"input": "Translate to business speak: I need more data to back this up", "target": "This needs stronger supporting evidence."}
+{"input": "Translate to business speak: can you punch this up a bit?", "target": "Could you add more impact here?"}
+{"input": "Translate to business speak: this feels rushed", "target": "This feels underdeveloped."}
+{"input": "Translate to business speak: the tone is wrong", "target": "The tone needs recalibration."}
+{"input": "Translate to business speak: this is much better", "target": "This is a significant improvement."}
+{"input": "Translate to business speak: I still have concerns", "target": "I still have reservations about this."}
+{"input": "Translate to business speak: we just got started", "target": "We've kicked off the initiative."}
+{"input": "Translate to business speak: we're in the middle of it", "target": "We're mid-execution on this."}
+{"input": "Translate to business speak: we hit a snag", "target": "We've encountered an unexpected blocker."}
+{"input": "Translate to business speak: we need to change course", "target": "We need to pivot."}
+{"input": "Translate to business speak: we're doing a trial run", "target": "We're running a pilot."}
+{"input": "Translate to business speak: we're almost ready to launch", "target": "We're approaching launch readiness."}
+{"input": "Translate to business speak: we need to slow down", "target": "We need to decelerate and reassess."}
+{"input": "Translate to business speak: we just wrapped the first round", "target": "We've completed the first iteration."}
+{"input": "Translate to business speak: things are looking good", "target": "The trajectory is positive."}
+{"input": "Translate to business speak: we're picking up speed", "target": "We're gaining momentum."}
+{"input": "Translate to business speak: we have a lot of moving parts", "target": "There are multiple workstreams in flight."}
+{"input": "Translate to business speak: we need to lock this down", "target": "We need to finalize this."}
+{"input": "Translate to business speak: we're still figuring out the details", "target": "We're still working through the specifics."}
+{"input": "Translate to business speak: we hit our target", "target": "We've achieved our goal."}
+{"input": "Translate to business speak: we missed the mark", "target": "We fell short of our target."}
+{"input": "Translate to business speak: we need to get back on track", "target": "We need to course-correct."}
+{"input": "Translate to business speak: this is taking up a lot of resources", "target": "This is resource-intensive."}
+{"input": "Translate to business speak: we're doing better than expected", "target": "We're outperforming expectations."}
+{"input": "Translate to business speak: we're making this too complicated", "target": "We're overcomplicating this."}
+{"input": "Translate to business speak: we need a clear plan", "target": "We need a defined roadmap."}
+{"input": "Translate to business speak: we're sorting out the logistics", "target": "We're working through the operational details."}
+{"input": "Translate to business speak: we need everyone pulling in the same direction", "target": "We need full team alignment."}
+{"input": "Translate to business speak: we're cutting some things to stay on budget", "target": "We're descoping to stay within budget."}
+{"input": "Translate to business speak: we just shipped the first version", "target": "We've released the initial version."}
+{"input": "Translate to business speak: we're doing a post-mortem", "target": "We're conducting a retrospective."}
+{"input": "Translate to business speak: I've heard a lot about you", "target": "I've heard great things about you."}
+{"input": "Translate to business speak: let me know how I can help", "target": "Please don't hesitate to leverage my support."}
+{"input": "Translate to business speak: I'm the new person on the team", "target": "I recently onboarded to the team."}
+{"input": "Translate to business speak: I handle the technical side of things", "target": "I own the technical workstream."}
+{"input": "Translate to business speak: we should collaborate more", "target": "There's a strong opportunity for us to partner here."}
+{"input": "Translate to business speak: I work closely with your team", "target": "I interface regularly with your team."}
+{"input": "Translate to business speak: let's find ways to work together", "target": "Let's explore opportunities for collaboration."}
+{"input": "Translate to business speak: I'm taking over from John", "target": "I'll be your new point of contact, taking over from John."}
+{"input": "Translate to business speak: I wanted to put a face to the name", "target": "I wanted to connect and put a face to the name."}
+{"input": "Translate to business speak: I'll be your main contact going forward", "target": "I'll be your primary point of contact going forward."}
+{"input": "Translate to business speak: great to finally meet you", "target": "It's great to finally connect."}
+{"input": "Translate to business speak: I've been looking forward to this", "target": "I've been looking forward to connecting."}
+{"input": "Translate to business speak: here's a bit about what I do", "target": "Here's a brief overview of my role."}
+{"input": "Translate to business speak: I'm cc'ing my manager on this", "target": "I'm looping in my manager for visibility."}
+{"input": "Translate to business speak: this is too risky", "target": "The risk profile here is too high."}
+{"input": "Translate to business speak: we shouldn't rush this", "target": "We should resist the urge to accelerate this prematurely."}
+{"input": "Translate to business speak: I'm not sold on this idea", "target": "I'm not yet aligned on this approach."}
+{"input": "Translate to business speak: this isn't the right time", "target": "The timing isn't right for this."}
+{"input": "Translate to business speak: we've been down this road before", "target": "We've explored this path previously."}
+{"input": "Translate to business speak: this will create more problems", "target": "This could introduce additional risk."}
+{"input": "Translate to business speak: I need more convincing", "target": "I'd need to see a stronger business case."}
+{"input": "Translate to business speak: this isn't our problem to solve", "target": "This falls outside our scope."}
+{"input": "Translate to business speak: let's not over-engineer this", "target": "Let's avoid over-engineering the solution."}
+{"input": "Translate to business speak: we shouldn't do this just because everyone else is", "target": "We shouldn't pursue this reactively."}
+{"input": "Translate to business speak: I'm not the decision maker here", "target": "This decision sits above my pay grade."}
+{"input": "Translate to business speak: we're not ready for this yet", "target": "We haven't reached the maturity level needed for this."}
+{"input": "Translate to business speak: this will slow everything down", "target": "This introduces significant friction."}
+{"input": "Translate to business speak: I don't think this is worth it", "target": "The ROI here is unclear."}
+{"input": "Translate to business speak: this is broken and people are noticing", "target": "This is a visible issue that needs immediate resolution."}
+{"input": "Translate to business speak: this could blow up", "target": "This has the potential to escalate significantly."}
+{"input": "Translate to business speak: we need all hands on deck", "target": "We need to mobilize the full team."}
+{"input": "Translate to business speak: this is a fire drill", "target": "We're in reactive mode on this."}
+{"input": "Translate to business speak: we need to get ahead of this", "target": "We need to be proactive here."}
+{"input": "Translate to business speak: the client is upset", "target": "We have an at-risk client relationship."}
+{"input": "Translate to business speak: this needs to be fixed before it goes live", "target": "This must be resolved pre-launch."}
+{"input": "Translate to business speak: we're losing money on this", "target": "This is having a direct impact on our bottom line."}
+{"input": "Translate to business speak: people are complaining", "target": "We're receiving negative feedback."}
+{"input": "Translate to business speak: this is a PR nightmare", "target": "This poses a significant reputational risk."}
+{"input": "Translate to business speak: we need a quick fix", "target": "We need a short-term mitigation."}
+{"input": "Translate to business speak: we can't let this happen again", "target": "We need to put guardrails in place to prevent recurrence."}
+{"input": "Translate to business speak: this keeps breaking", "target": "This is a recurring issue."}
+{"input": "Translate to business speak: we're behind and it's bad", "target": "We have a significant timeline risk."}
+{"input": "Translate to business speak: here's the deal", "target": "Here's the situation:"}
+{"input": "Translate to business speak: the short answer is no", "target": "The short answer is that we can't move forward with this."}
+{"input": "Translate to business speak: we made a decision", "target": "A decision has been made."}
+{"input": "Translate to business speak: just so we're on the same page", "target": "I want to ensure we're aligned."}
+{"input": "Translate to business speak: here's what we know so far", "target": "Here's what we have visibility into at this stage."}
+{"input": "Translate to business speak: I'll keep this brief", "target": "I'll keep this concise."}
+{"input": "Translate to business speak: the numbers look good", "target": "The data is trending positively."}
+{"input": "Translate to business speak: we hit a record this month", "target": "We achieved a record high this month."}
+{"input": "Translate to business speak: here's the full picture", "target": "Here's the full context."}
+{"input": "Translate to business speak: this is still up in the air", "target": "This is still TBD."}
+{"input": "Translate to business speak: we're still gathering information", "target": "We're still in the discovery phase."}
+{"input": "Translate to business speak: the data tells a different story", "target": "The data doesn't support that narrative."}
+{"input": "Translate to business speak: this was a learning experience", "target": "This was a valuable learning opportunity."}
+{"input": "Translate to business speak: things went sideways", "target": "The execution didn't go as planned."}
+{"input": "Translate to business speak: here's the good news and the bad news", "target": "There are both positive and negative developments to share."}
+{"input": "Translate to business speak: we overcomplicated it", "target": "We over-engineered the solution."}
+{"input": "Translate to business speak: we should have caught this earlier", "target": "This should have been identified upstream."}
+{"input": "Translate to business speak: this worked better than expected", "target": "This exceeded our initial expectations."}
+{"input": "Translate to business speak: I'll get back to you with more details", "target": "I'll follow up with additional context."}
+{"input": "Translate to business speak: don't overthink this", "target": "Let's not over-index on this."}
+{"input": "Translate to business speak: thanks for sticking with this", "target": "Thank you for your continued partnership."}
+{"input": "Translate to business speak: let me know if you run into issues", "target": "Please flag any blockers as they arise."}
+{"input": "Translate to business speak: I'm here if you need anything", "target": "I'm available should you need anything."}
+{"input": "Translate to business speak: let's make sure we follow through on this", "target": "Let's ensure we close the loop on this."}
+{"input": "Translate to business speak: I'll send a recap after the call", "target": "I'll follow up with a meeting summary."}
+{"input": "Translate to business speak: thanks for the quick response", "target": "Thank you for your prompt response."}
+{"input": "Translate to business speak: let's keep this moving", "target": "Let's maintain momentum on this."}
+{"input": "Translate to business speak: I'll take it from here", "target": "I'll own this from here."}
+{"input": "Translate to business speak: we're in good shape", "target": "We're well-positioned."}
+{"input": "Translate to business speak: thanks for getting this done", "target": "Thank you for driving this to completion."}
+{"input": "Translate to business speak: I appreciate your help on this", "target": "I appreciate your support on this."}
+{"input": "Translate to business speak: looking forward to next steps", "target": "Looking forward to progressing this."}
+{"input": "Translate to business speak: let's nail this one", "target": "Let's execute on this effectively."}
+{"input": "Translate to business speak: I'll keep you posted", "target": "I'll keep you in the loop."}
+{"input": "Translate to business speak: we got this", "target": "We're well-equipped to handle this."}
+{"input": "Translate to business speak: thanks for being flexible", "target": "Thank you for your flexibility."}
+{"input": "Translate to business speak: let's debrief after", "target": "Let's regroup post-meeting."}
+{"input": "Translate to business speak: I'll own this going forward", "target": "I'll take accountability for this going forward."}
+{"input": "Translate to business speak: let's close this out", "target": "Let's drive this to closure."}
+{"input": "Translate to business speak: good work everyone", "target": "Great work by the team on this."}
+{"input": "Translate to business speak: we can work something out", "target": "There's room to find a mutually beneficial path forward."}
+{"input": "Translate to business speak: let's meet in the middle", "target": "Let's find a middle ground."}
+{"input": "Translate to business speak: that doesn't work for us", "target": "That doesn't align with our needs."}
+{"input": "Translate to business speak: we'd be open to that", "target": "We're open to exploring that."}
+{"input": "Translate to business speak: can we get something in writing?", "target": "Can we formalize this in writing?"}
+{"input": "Translate to business speak: we need more time to decide", "target": "We need additional time to evaluate."}
+{"input": "Translate to business speak: we're almost at an agreement", "target": "We're close to reaching alignment."}
+{"input": "Translate to business speak: let's shake on it", "target": "Let's formalize our agreement."}
+{"input": "Translate to business speak: we'll need some concessions", "target": "We'll need some flexibility on your end."}
+{"input": "Translate to business speak: this is a good deal for both of us", "target": "This is a mutually beneficial arrangement."}
+{"input": "Translate to business speak: we can be flexible on price", "target": "There's flexibility on our end regarding pricing."}
+{"input": "Translate to business speak: let's revisit this next quarter", "target": "Let's revisit this in Q next quarter."}
+{"input": "Translate to business speak: we're willing to try it your way", "target": "We're open to your proposed approach."}
+{"input": "Translate to business speak: we need a game plan", "target": "We need a strategic framework."}
+{"input": "Translate to business speak: let's think bigger", "target": "Let's think more strategically."}
+{"input": "Translate to business speak: we're too focused on the details", "target": "We're getting lost in the weeds."}
+{"input": "Translate to business speak: let's zoom out", "target": "Let's take a step back and look at the big picture."}
+{"input": "Translate to business speak: we need to be more strategic", "target": "We need to take a more intentional approach."}
+{"input": "Translate to business speak: this isn't scalable", "target": "This doesn't scale."}
+{"input": "Translate to business speak: we're solving the wrong problem", "target": "We're not addressing the root cause."}
+{"input": "Translate to business speak: let's think about the long term", "target": "Let's consider the long-term implications."}
+{"input": "Translate to business speak: we need to prioritize better", "target": "We need to sharpen our prioritization."}
+{"input": "Translate to business speak: we can't do everything at once", "target": "We need to be deliberate about sequencing."}
+{"input": "Translate to business speak: let's focus on what matters most", "target": "Let's focus on the highest-impact work."}
+{"input": "Translate to business speak: we're spreading ourselves too thin", "target": "We're overextended across too many initiatives."}
+{"input": "Translate to business speak: we need to double down on what's working", "target": "We need to double down on our highest-performing areas."}
+{"input": "Translate to business speak: we should learn from our mistakes", "target": "We should apply learnings from past iterations."}
+{"input": "Translate to business speak: let's not reinvent the wheel", "target": "Let's leverage existing frameworks where possible."}
+{"input": "Translate to business speak: we need quick wins", "target": "We need to identify low-hanging fruit."}
+{"input": "Translate to business speak: let's be realistic about what we can do", "target": "Let's right-size our ambitions to our capacity."}
+{"input": "Translate to business speak: we need to get everyone aligned", "target": "We need to drive cross-functional alignment."}
+{"input": "Translate to business speak: this could be a big opportunity", "target": "There's significant upside potential here."}
+{"input": "Translate to business speak: we need to move fast", "target": "We need to move with urgency."}
+{"input": "Translate to business speak: the numbers are down", "target": "We're seeing a decline in our key metrics."}
+{"input": "Translate to business speak: we need to do better", "target": "There's room to improve our performance."}
+{"input": "Translate to business speak: we crushed our targets", "target": "We significantly exceeded our targets."}
+{"input": "Translate to business speak: things are trending in the wrong direction", "target": "We're seeing negative trends in the data."}
+{"input": "Translate to business speak: we need to track this better", "target": "We need better visibility into this metric."}
+{"input": "Translate to business speak: what does success look like?", "target": "What are the success criteria here?"}
+{"input": "Translate to business speak: we're not measuring the right things", "target": "Our current metrics don't capture the right signal."}
+{"input": "Translate to business speak: the ROI isn't there", "target": "The return on investment doesn't justify the effort."}
+{"input": "Translate to business speak: let's set some targets", "target": "Let's establish clear KPIs."}
+{"input": "Translate to business speak: we need a dashboard for this", "target": "We need better tooling to track this."}
+{"input": "Translate to business speak: how do we know if this worked?", "target": "How do we measure success here?"}
+{"input": "Translate to business speak: the trend is up", "target": "We're seeing positive momentum in the data."}
+{"input": "Translate to business speak: we're leaving money on the table", "target": "There's unrealized value we're not capturing."}
+{"input": "Translate to business speak: we need more people on this", "target": "We need to staff up on this."}
+{"input": "Translate to business speak: who's doing what?", "target": "Can we clarify ownership and roles?"}
+{"input": "Translate to business speak: we're understaffed", "target": "We don't have the headcount to execute this well."}
+{"input": "Translate to business speak: let's not duplicate work", "target": "Let's avoid redundant efforts across the team."}
+{"input": "Translate to business speak: we need a clearer chain of command", "target": "We need clearer accountability structures."}
+{"input": "Translate to business speak: everyone needs to pull their weight", "target": "Everyone needs to contribute their share."}
+{"input": "Translate to business speak: let's give credit where it's due", "target": "Let's acknowledge the contributions here."}
+{"input": "Translate to business speak: we need to upskill the team", "target": "We need to invest in developing the team's capabilities."}
+{"input": "Translate to business speak: I'll bring in some outside help", "target": "I'll engage external resources."}
+{"input": "Translate to business speak: we need to set clearer expectations", "target": "We need to align on expectations upfront."}
+{"input": "Translate to business speak: this is a team effort", "target": "This requires full cross-functional collaboration."}
+{"input": "Translate to business speak: we're a small team with a lot to do", "target": "We're a lean team with significant scope."}
+{"input": "Translate to business speak: let's celebrate this win", "target": "Let's take a moment to recognize this achievement."}
+{"input": "Translate to business speak: we need to be more collaborative", "target": "We need to foster stronger cross-team collaboration."}
+{"input": "Translate to business speak: our customers are unhappy", "target": "We're seeing declining customer satisfaction."}
+{"input": "Translate to business speak: users love this feature", "target": "This feature is resonating strongly with users."}
+{"input": "Translate to business speak: we need to build this faster", "target": "We need to accelerate delivery on this."}
+{"input": "Translate to business speak: this doesn't work the way users expect", "target": "There's a mismatch between user expectations and current behavior."}
+{"input": "Translate to business speak: let's talk to more customers", "target": "Let's increase our customer touchpoints."}
+{"input": "Translate to business speak: we need to improve the experience", "target": "We need to enhance the user experience."}
+{"input": "Translate to business speak: people keep asking for this feature", "target": "There's consistent demand for this capability."}
+{"input": "Translate to business speak: we built the wrong thing", "target": "We misaligned on the product requirements."}
+{"input": "Translate to business speak: let's ship something small first", "target": "Let's start with an MVP."}
+{"input": "Translate to business speak: users are churning", "target": "We're seeing elevated churn rates."}
+{"input": "Translate to business speak: this is a must-have", "target": "This is a table-stakes requirement."}
+{"input": "Translate to business speak: this is nice to have", "target": "This is a nice-to-have."}
+{"input": "Translate to business speak: we need to simplify the product", "target": "We need to reduce friction in the product experience."}
+{"input": "Translate to business speak: customers are comparing us to our competitors", "target": "We're seeing competitive pressure in this area."}
+{"input": "Translate to business speak: let's get feedback before we build more", "target": "Let's validate before we continue building."}
+{"input": "Translate to business speak: let's think outside the box", "target": "Let's think outside the box on this."}
+{"input": "Translate to business speak: we need to move the needle", "target": "We need to move the needle here."}
+{"input": "Translate to business speak: let's not boil the ocean", "target": "Let's be deliberate about scope \u2014 we don't want to boil the ocean."}
+{"input": "Translate to business speak: we need to socialize this idea", "target": "We need to socialize this across the org."}
+{"input": "Translate to business speak: let's take this offline", "target": "Let's take this offline."}
+{"input": "Translate to business speak: we need to be more agile", "target": "We need to operate with more agility."}
+{"input": "Translate to business speak: let's future-proof this", "target": "Let's build this in a way that's future-proof."}
+{"input": "Translate to business speak: we need to be data-driven", "target": "We need to be more data-driven in our decision-making."}
+{"input": "Translate to business speak: let's get granular on this", "target": "Let's do a deep dive on this."}
+{"input": "Translate to business speak: we need to think about this holistically", "target": "We need to take a holistic view here."}
+{"input": "Translate to business speak: this is a paradigm shift", "target": "This represents a significant paradigm shift."}
+{"input": "Translate to business speak: we need to operationalize this", "target": "We need to operationalize this approach."}
+{"input": "Translate to business speak: let's democratize access to this", "target": "Let's democratize access to this capability."}
+{"input": "Translate to business speak: we need to be intentional here", "target": "We need to be intentional about our approach."}
+{"input": "Translate to business speak: this is a force multiplier", "target": "This is a true force multiplier for the team."}
+{"input": "Translate to business speak: let's pressure test this", "target": "Let's pressure-test this assumption."}
+{"input": "Translate to business speak: we need to close the feedback loop", "target": "We need to close the loop on this feedback."}
+{"input": "Translate to business speak: let's sunset this", "target": "Let's sunset this initiative."}
+{"input": "Translate to business speak: this is table stakes", "target": "This is table stakes at this point."}
+{"input": "Translate to business speak: we need to right-size this", "target": "We need to right-size our approach here."}
